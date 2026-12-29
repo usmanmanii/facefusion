@@ -1,5 +1,12 @@
+# restored
+.vscode
+
 .assets
 .idea
 
-config.bat
 node_modules
+
+# env files
+.env
+.env.*
+!.env.example
